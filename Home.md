@@ -2,7 +2,7 @@
 Alert is pretty easy to use, customise and extend.
 There are 5 out-of-box alert types, fortunately you can easily create custom types.
 
-## Field Alerts
+## Field Alert
 ```php
   Alert::field('Username looks good')
   ->name('username')
@@ -19,7 +19,27 @@ There are 5 out-of-box alert types, fortunately you can easily create custom typ
 ```
 <img width="1178" alt="Untitled" src="https://github.com/digitlimit/alert/assets/2041419/54345b92-3182-4b47-89bc-5e9da0fbf473">
 
-## Modal Alerts
+## FieldBag Alert
+```php
+   $validator = validator(
+       [
+          'username' => '', 
+          'password' => 'pass'
+       ], 
+       [
+          'username' => 'required', 
+          'password' => 'required|min:6'
+       ]
+   );
+
+   Alert::fieldBag($validator)
+   ->error()
+   ->flash();
+```
+
+<img width="1177" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/df8cb20a-95e0-49cf-ace0-4d572b4d0083">
+
+## Modal Alert
 ```php
   Alert::modal('Your message has been received, you will hear from us soon')
      ->title('Thanks!')
