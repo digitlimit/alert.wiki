@@ -1,1 +1,8 @@
-Welcome to the alert wiki!
+> # Welcome to the alert wiki!
+Alert is pretty easy to use and very easy to customise and extend.
+There are 5 out-of-box alert types, fortunately you can easily create custom types.
+
+## Field Alerts
+<img width="1178" alt="Untitled" src="https://github.com/digitlimit/alert/assets/2041419/54345b92-3182-4b47-89bc-5e9da0fbf473">
+
+## Modal Alerts
