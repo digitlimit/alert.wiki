@@ -1,5 +1,5 @@
 > # Welcome to the alert wiki!
-Alert is pretty easy to use and very easy to customise and extend.
+Alert is pretty easy to use, customise and extend.
 There are 5 out-of-box alert types, fortunately you can easily create custom types.
 
 ## Field Alerts
