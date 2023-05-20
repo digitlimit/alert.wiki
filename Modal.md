@@ -71,12 +71,41 @@ Alert::modal('Sure you want to approve request?')
 ## Modal View
 The modal view allows you to pass a view to the modal
 
-```php
-     Alert::modal('Your message has been received, you will hear from us soon')
-     ->centered()
-     ->view(view('form.signup', ['name' => 'Emeka']))
-     ->flash();
+**Example**
+1. Create a view - resources/views/form/signup.blade.php
+
+```html
+<div class="container">
+    <div class="row">
+        <div class="col-lg-12">
+            <form class="mt-3">
+                <div class="mb-3">
+                  <label for="email" class="form-label">Email address</label>
+                  <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                  <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                </div>
+                <div class="mb-3">
+                  <label for="password" class="form-label">Password</label>
+                  <input type="password" class="form-control" id="password">
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>            
+        </div>
+    </div>
+</div>
 ```
+
+2. In the application
+```php
+      Alert::modal()
+      ->view(view('form.signup', ['name' => 'Emeka']))
+      ->centered()
+      ->flash();
+```
+
+3. Result
+<img width="1170" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/e1feb20a-f6ed-412f-ac94-48b0dd13056d">
+
 
 
 **Example**
