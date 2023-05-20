@@ -4,7 +4,7 @@ The modal alert provides some fluent methods for displaying modal dialog box on 
 
 # Features
 
-**Modal title - Optional**
+## Modal title - Optional
 Most times you want to give your modal an explanatory title.
 
 In the application
@@ -19,7 +19,7 @@ In the blade
  <x-alert-modal />
 ```
 
-**Modal message**
+## Modal message
 You can pass a message directly in the modal method
 ```php
 Alert::modal('You just completed your weekly goals')
