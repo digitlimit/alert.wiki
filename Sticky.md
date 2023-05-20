@@ -61,7 +61,7 @@ Alert::sticky(...)->light();
 Alert::sticky(...)->dark();
 ```
 
-# Sticky Forget
+## Sticky Forget
 Since Stickies are very persistent, you can use the forget method to remove when necessary.
 
 This will remove an untagged sticky
