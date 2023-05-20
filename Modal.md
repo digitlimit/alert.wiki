@@ -1,14 +1,17 @@
 # Modal Alert
 
-The field alert provides some fluent methods for displaying messages for form fields.
+The modal alert provides some fluent methods for displaying modal dialog box on the page.
 
 # Features
 
-**Field name - Required**
-This feature enables you to name the field alerts. Usually the name of the HTML form element.
-The name is not required when sending Laravel MessageBag to the fields
+**Modal title - Optional**
+Most times you want to give your modal an explanatory title.
 
-**Example:**
+```php
+Alert::modal('You just completed your weekly goals')
+->title('Congratulations')
+->flash()
+```
 
 In the application
 
