@@ -40,7 +40,6 @@ The position of the notify on the screen can be controlled by calling one of the
 
 ```php
 Alert::notify()->centered()->flash();
-Alert::notify()->centered()->flash();
 Alert::notify()->topLeft()->flash();
 Alert::notify()->topRight()->flash();
 Alert::notify()->topCenter()->flash();
