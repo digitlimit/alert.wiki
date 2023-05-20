@@ -64,6 +64,7 @@ Alert::stickForget('contact')
 
 <img width="1177" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/df8cb20a-95e0-49cf-ace0-4d572b4d0083">
 
+
 ## Modal Alert
 ```php
   Alert::modal('Your message has been received, you will hear from us soon')
