@@ -19,6 +19,11 @@ There are 5 out-of-box alert types, fortunately you can easily create custom typ
    ->warning()
    ->flash();
 ```
+
+Then much later from anywhere
+```php
+Alert::stickForget('contact')
+```
 <img width="1180" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/d7e20f6c-7cb7-499f-9324-d6210438e1d4">
 
 
