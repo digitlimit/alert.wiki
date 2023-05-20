@@ -7,29 +7,32 @@ The modal alert provides some fluent methods for displaying modal dialog box on 
 **Modal title - Optional**
 Most times you want to give your modal an explanatory title.
 
+In the application
 ```php
 Alert::modal('You just completed your weekly goals')
 ->title('Congratulations')
 ->flash()
 ```
 
-In the application
-
-```php
-Alert::field('Username looks good')
-->name('username')
-->error()
-->flash();
-```
-
 In the blade 
-
 ```html
-<x-alert-field name="password" />
+ <x-alert-modal />
 ```
 
-**Field tag - Optional**
-This feature ensures that your field messages are displayed for only some groups of tags.
+**Modal message**
+You can pass a message directly in the modal method
+```php
+Alert::modal('You just completed your weekly goals')
+->flash()
+```
+
+OR via the **message** method
+```php
+Alert::modal()
+->message('You just completed your weekly goals')
+->flash()
+```
+
 
 **Example**
 
