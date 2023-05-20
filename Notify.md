@@ -19,22 +19,22 @@ Alert::notify('Backup completed successfully')
  <x-alert-notify />
 ```
 
-## Modal message
-You can pass a message directly in the modal method
+## Sticky message
+You can pass a message directly in the sticky method
 ```php
-Alert::modal('You just completed your weekly goals')
+Alert::sticky('Backup completed successfully')
 ->flash()
 ```
 
 or via the **message** method
 ```php
-Alert::modal()
+Alert::sticky()
 ->message('You just completed your weekly goals')
 ->flash()
 ```
 
-## Modal size
-The size of the modal can be set by calling one of the available methods
+## Stick size
+The size of the sticky can be set by calling one of the available methods
 
 ```php
 Alert::modal()->small()->flash();
