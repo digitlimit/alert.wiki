@@ -101,3 +101,23 @@ In the blade
 
 Result
 <img width="1176" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/83e82ddd-f914-4b34-b37b-dff306f93464">
+
+Somewhere later, ideally, after a successful action
+```php
+<?php
+
+namespace App\Http\Controllers;
+
+use Digitlimit\Alert\Facades\Alert;
+
+class BillingController extends Controller
+{
+    public function payment()
+    {
+       // payment completed 
+       // etc
+  
+       Alert::stickyForget('billing');
+    }
+}
+```
