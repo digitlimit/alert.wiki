@@ -4,7 +4,7 @@ The modal alert provides some fluent methods for displaying modal dialog box on 
 
 # Features
 
-## Modal title - Optional
+## Modal title
 Most times you want to give your modal an explanatory title.
 
 In the application
@@ -26,12 +26,48 @@ Alert::modal('You just completed your weekly goals')
 ->flash()
 ```
 
-OR via the **message** method
+or via the **message** method
 ```php
 Alert::modal()
 ->message('You just completed your weekly goals')
 ->flash()
 ```
+
+## Modal size
+The size of the modal can be set by calling one of the available methods
+
+```php
+Alert::modal()->small()->flash();
+Alert::modal()->large()->flash();
+Alert::modal()->extraLarge()->flash();
+Alert::modal()->fullscreen()->flash();
+```
+
+## Modal Position
+The position of the modal on the screen can be controlled by calling one of the available methods
+
+```php
+Alert::modal()->centered()->flash();
+```
+
+## Modal Scrollability
+To make the modal scrollable, you call the scrollable method
+
+```php
+Alert::modal()->scrollable()->flash();
+```
+
+## Modal Buttons
+Sometimes we want to have some actions buttons on the modal.
+You can achieve this by calling the action and cancel methods
+
+```php
+Alert::modal('Sure you want to approve request?')
+->action('Yes', route('visa.approve', $request->id))
+->cancel('Cancel')
+->flash();
+```
+
 
 
 **Example**
