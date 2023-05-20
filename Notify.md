@@ -20,13 +20,15 @@ Alert::notify('Backup completed successfully')
 ```
 
 ## Sticky message
-You can pass a message directly in the sticky method
+> You can pass a message directly in the sticky method
+
 ```php
 Alert::sticky('Backup completed successfully')
 ->flash()
 ```
 
-or via the **message** method
+> or via the **message** method
+
 ```php
 Alert::sticky()
 ->message('You just completed your weekly goals')
