@@ -10,6 +10,17 @@ There are 5 out-of-box alert types, fortunately you can easily create custom typ
 ```
 <img width="1171" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/399989c6-d58f-462f-aef5-04c4b4f1e0b3">
 
+## Sticky Alert
+```php
+   Alert::sticky('Your subscription has expired and we are unable to charge your credit card')
+   ->title('Billing')
+   ->action('Yes', '/')
+   ->tag('contact')
+   ->warning()
+   ->flash();
+```
+<img width="1180" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/d7e20f6c-7cb7-499f-9324-d6210438e1d4">
+
 
 ## Field Alert
 ```php
