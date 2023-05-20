@@ -3,8 +3,9 @@
 The field alert provides some fluent methods for displaying messages for form fields.
 
 # Features
+The field alert has lots of helpful methods that makes it easy to use
 
-**Field name - Required**
+## Field name - Required
 This feature enables you to name the field alerts. Usually the name of the HTML form element.
 The name is not required when sending Laravel MessageBag to the fields
 
@@ -25,7 +26,7 @@ In the blade
 <x-alert-field name="password" />
 ```
 
-**Field tag - Optional**
+## Field tag - Optional
 This feature ensures that your field messages are displayed for only some groups of tags.
 
 **Example**
@@ -46,7 +47,7 @@ In the blade
 <x-alert-field name="username" tag="login" />
 ```
 
-**Field level**
+## Field level
 
 The field level is the color of the field message. The available levels are:
 
@@ -61,7 +62,7 @@ Alert::field(...)->name(...)->light();
 Alert::field(...)->name(...)->dark();
 ```
 
-**More Examples**
+## More Examples
 
 **Example 1**
 
