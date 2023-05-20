@@ -214,7 +214,7 @@ return [
  <x-alert-text />
 ```
 
-## Examples
+# Examples
 **In the application**
 
 ```php
