@@ -76,3 +76,16 @@ Alert::stickForget('contact')
      ->flash();
 ```
 <img width="1432" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/bec8102d-86a0-4a73-859b-aa0d6ec03c32">
+
+## Notify Alert
+```php
+  Alert::notify('Some errors occurred!')
+  ->title('Opps!')
+  ->bottomRight()
+  ->tag('contact')
+  ->error()
+  ->flash();
+```
+
+<img width="1166" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/c0b0e8bb-d91f-4176-adba-9556223dcd26">
+
