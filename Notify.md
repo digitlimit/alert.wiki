@@ -50,7 +50,7 @@ Alert::notify()->bottomCenter()->flash();
 
 ## Notify levels
 
-The notify level is the color of the modal title. Choose from any of the following.
+The notify level is the color of the notify title. Choose from any of the following.
 
 ```php
 Alert::notify(...)->primary();
