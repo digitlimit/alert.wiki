@@ -46,3 +46,4 @@ Alert::message(...)->dark();
 ```
 
 > Result
+<img width="1179" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/8ae85e6a-8b76-4387-ba44-b6e6a8bb22c2">
