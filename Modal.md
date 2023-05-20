@@ -68,6 +68,15 @@ Alert::modal('Sure you want to approve request?')
 ->flash();
 ```
 
+## Modal View
+The modal view allows you to pass a view to the modal
+
+```php
+     Alert::modal('Your message has been received, you will hear from us soon')
+     ->centered()
+     ->view(view('form.signup', ['name' => 'Emeka']))
+     ->flash();
+```
 
 
 **Example**
