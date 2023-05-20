@@ -93,7 +93,7 @@ This will remove a sticky tagged **billing**
    ->flash();
 ```
 
-In the blade 
+> In the blade 
 ```html
    <x-alert-sticky tag="billing" />
    <x-alert-sticky tag="membership" />
