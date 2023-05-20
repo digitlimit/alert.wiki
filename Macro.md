@@ -3,7 +3,7 @@
 The Macro provides a flexible way to extend the functionality of alert.
 
 **Example:**
-In this example, we will create a custom alert type called "Text"
+In this example, we will create a custom alert type called **Text**
 
 > 1. **In the boot method of the AppServiceProvider, register a macro**
 
@@ -39,7 +39,7 @@ class AppServiceProvider extends ServiceProvider
 }
 ```
 
-> 2. **Create a view component for "Text" alert type**
+> 2. **Create a view component for **Text** alert type**
 ```php
 php artisan make:component Text
 ```
@@ -86,9 +86,10 @@ class Text extends Component
 ```
 
 > 3. **Create Text alert type**
-The class MUST,
-Implement: `Digitlimit\Alert\Message\MessageInterface`
-Extend:    `Digitlimit\Alert\Message\AbstractMessage;`
+
+The class MUST<br>
+- Implement: `Digitlimit\Alert\Message\MessageInterface`
+- Extend:    `Digitlimit\Alert\Message\AbstractMessage;`
 
 ```php
 <?php
