@@ -2,6 +2,15 @@
 Alert is pretty easy to use, customise and extend.
 There are 5 out-of-box alert types, fortunately you can easily create custom types.
 
+## Message Alert
+```php
+   Alert::message('Welcome! Please complete your profile')
+   ->info()
+   ->flash();
+```
+<img width="1171" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/399989c6-d58f-462f-aef5-04c4b4f1e0b3">
+
+
 ## Field Alert
 ```php
   Alert::field('Username looks good')
