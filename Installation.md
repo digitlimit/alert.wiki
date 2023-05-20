@@ -1,17 +1,13 @@
 # Installation
 
-
-
-
-
 > #### 1. Install Alert with composer:
 
 ```php
 composer require digitlimit/alert
 ```
 
-> #### 2. Somewhere in the blade template
+> #### 2. Publish the config file and views if necessary
 
-```html
-<x-alert-message />
+```php
+ php artisan vendor:publish --provider="Digitlimit\Gender\GenderServiceProvider"
 ```
