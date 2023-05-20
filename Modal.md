@@ -104,7 +104,8 @@ The modal view allows you to pass a view to the modal
 ```
 
 3. Result
-<img width="1170" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/e1feb20a-f6ed-412f-ac94-48b0dd13056d">
+<img width="1436" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/94d4b1f5-4019-41bf-a104-0c16cd8fcba9">
+
 
 
 
