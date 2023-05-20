@@ -76,7 +76,7 @@ This will remove a sticky tagged **billing**
 
 ## Examples
 
-In the application
+> In the application
 ```php
    Alert::sticky('Your subscription has expired and we are unable to charge your credit card')
    ->title('Billing')
@@ -99,10 +99,10 @@ In the blade
    <x-alert-sticky tag="membership" />
 ```
 
-Result
+> Result
 <img width="1176" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/83e82ddd-f914-4b34-b37b-dff306f93464">
 
-Somewhere later, ideally, after a successful action
+> Somewhere later, ideally, after a successful action
 ```php
 <?php
 
