@@ -40,7 +40,7 @@ Sometimes we want to have an action button on the sticky.
 ```php
    Alert::modal('Your subscription has expired and we are unable to charge your credit card')
    ->title('Billing')
-   ->action('Pay', route('subscriptions.payment'))
+   ->action('Pay', route('billing.subscriptions.payment'))
    ->flash();
 ```
 <img width="1180" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/ca1923ad-bca4-4e49-9bfa-3e424109950b">
@@ -73,3 +73,31 @@ This will remove a sticky tagged **billing**
 ```php
    Alert::stickForget('billing');
 ```
+
+## Examples
+
+In the application
+```php
+   Alert::sticky('Your subscription has expired and we are unable to charge your credit card')
+   ->title('Billing')
+   ->action('Pay', '/billing/subscription/payment')
+   ->tag('billing')
+   ->warning()
+   ->flash();
+
+   Alert::sticky('Your trial period will expire in 4 days')
+   ->title('Membership')
+   ->action('Upgrade', '/memberships/upgrade')
+   ->tag('membership')
+   ->info()
+   ->flash();
+```
+
+In the blade 
+```html
+   <x-alert-sticky tag="billing" />
+   <x-alert-sticky tag="membership" />
+```
+
+Result
+<img width="1176" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/83e82ddd-f914-4b34-b37b-dff306f93464">
