@@ -72,7 +72,7 @@ Alert::modal('Sure you want to approve request?')
 The modal view allows you to pass a view to the modal
 
 **Example**
-1. Create a view - resources/views/form/signup.blade.php
+> 1. Create a view - resources/views/form/signup.blade.php
 
 ```html
 <div class="container">
@@ -95,7 +95,7 @@ The modal view allows you to pass a view to the modal
 </div>
 ```
 
-2. In the application
+> 2. In the application
 ```php
       Alert::modal()
       ->view(view('form.signup', ['name' => 'Emeka']))
@@ -103,7 +103,7 @@ The modal view allows you to pass a view to the modal
       ->flash();
 ```
 
-3. Result
+> 3. Result
 <img width="1436" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/94d4b1f5-4019-41bf-a104-0c16cd8fcba9">
 
 
