@@ -60,3 +60,16 @@ Alert::sticky(...)->warning();
 Alert::sticky(...)->light();
 Alert::sticky(...)->dark();
 ```
+
+# Sticky Forget
+Since Stickies are very persistent, you can use the forget method to remove when necessary.
+
+This will remove an untagged sticky
+```php
+   Alert::stickForget();
+```
+
+This will remove a sticky tagged **billing**
+```php
+   Alert::stickForget('billing');
+```
