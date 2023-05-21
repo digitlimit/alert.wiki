@@ -115,6 +115,9 @@ In the Blade
 <x-alert-field name="lastname" tag="contact" />
 ```
 
+Result
+<img width="1170" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/d9f80f3e-2b76-4b43-9caa-87a8a022b7b6">
+
 
 ## More Examples
 
