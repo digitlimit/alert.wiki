@@ -66,6 +66,8 @@ Alert::field(...)->name(...)->dark();
 By default field alerts also displays Laravel validation errors.
 It works with Laravel Form request and Validation redirections 
 
+> ### For Laravel Unamed Error Bags
+
 ```php
    $validator = validator(
       ['firstname' => '', 'lastname' => ''], 
@@ -112,8 +114,6 @@ In the Blade
 <x-alert-field name="firstname" tag="contact" />
 <x-alert-field name="lastname" tag="contact" />
 ```
-
-
 
 
 ## More Examples
