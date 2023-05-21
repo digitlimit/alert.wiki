@@ -62,6 +62,60 @@ Alert::field(...)->name(...)->light();
 Alert::field(...)->name(...)->dark();
 ```
 
+## Laravel Validation Errors
+By default field alerts also displays Laravel validation errors.
+It works with Laravel Form request and Validation redirections 
+
+```php
+   $validator = validator(
+      ['firstname' => '', 'lastname' => ''], 
+      [
+         'firstname' => 'required', 
+         'lastname'  => 'required'
+      ]
+   );
+
+   return redirect()
+   ->back()
+   ->withErrors($validator);
+```
+
+In the Blade
+```html
+<x-alert-field name="firstname" />
+<x-alert-field name="lastname" />
+```
+
+> ### For Laravel Named Error Bags
+Instead of doing this:
+```php
+{{ $errors->contact->first('firstname') }}
+```
+We could do this:
+
+```php
+   $validator = validator(
+      ['firstname' => '', 'lastname' => ''], 
+      [
+         'firstname' => 'required', 
+         'lastname'  => 'required'
+      ]
+   );
+
+   return redirect()
+   ->back()
+   ->withErrors($validator, 'contact');
+```
+
+In the Blade
+```html
+<x-alert-field name="firstname" tag="contact" />
+<x-alert-field name="lastname" tag="contact" />
+```
+
+
+
+
 ## More Examples
 
 **Example 1**
