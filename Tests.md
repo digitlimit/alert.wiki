@@ -10,5 +10,9 @@ php vendor/bin/testbench package:test
 ```
 
 ## Test coverage
-The test covers about 80 percent of the features of the alert.
-More tests will be added.
+
+```php
+XDEBUG_MODE=coverage php vendor/bin/testbench package:test --coverage
+```
+The test covers about 81% of the source code.
+More tests will be added to target 100% coverage in beta version.
