@@ -23,6 +23,14 @@ In the application
          'password' => 'required|min:6'
       ]
    );
+   
+   Alert::fieldBag()
+   ->tag('login')
+   ->errors($validator)
+   ->error()
+   ->flash();
+
+   or
 
    Alert::fieldBag($validator)
    ->tag('login')
@@ -60,6 +68,36 @@ In the blade
 
 Result
 <img width="1173" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/529580c1-eea3-457b-9e96-a643408042f2">
+
+## FieldBag Messages
+You can also send multiple messages to the fields through the messages method
+
+In the application
+```php
+   use Illuminate\Support\MessageBag;
+
+   $messages = new MessageBag([
+     'username' => 'The username looks good',
+     'password' => "The password look cool"
+   ]);
+
+   Alert::fieldBag()
+   ->messages($messages)
+   ->tag('login')
+   ->success()
+   ->flash();
+
+   or 
+
+  Alert::fieldBag($messages)
+   ->tag('login')
+   ->success()
+   ->flash();
+```
+
+Result
+<img width="1170" alt="image" src="https://github.com/digitlimit/alert/assets/2041419/eba64e6d-42b2-45fb-9351-7bff026dd2da">
+
 
 
 ## FieldBag level
