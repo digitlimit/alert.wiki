@@ -9,7 +9,7 @@ composer require digitlimit/alert
 > #### 2. Publish the config file and views if necessary
 
 ```php
- php artisan vendor:publish --provider="Digitlimit\Gender\GenderServiceProvider"
+ php artisan vendor:publish --provider="Digitlimit\Alert\AlertServiceProvider"
 ```
 
 > #### 3. Somewhere in the blade template
